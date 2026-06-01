@@ -1,0 +1,52 @@
+body {
+margin:0;
+font-family:Arial;
+background:#0b0f1a;
+color:white;
+}
+
+header {
+background:linear-gradient(90deg,#1e3c72,#2a5298);
+padding:25px;
+text-align:center;
+}
+
+nav {
+background:#111;
+padding:10px;
+text-align:center;
+}
+
+nav a {
+color:#00ffd5;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.container {
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+.card {
+background:#151a2e;
+padding:15px;
+margin:15px 0;
+border-radius:12px;
+transition:0.3s;
+}
+
+.card:hover {
+transform:scale(1.03);
+}
+
+button {
+padding:10px;
+border:none;
+border-radius:8px;
+background:#00ffd5;
+cursor:pointer;
+margin-top:10px;
+}

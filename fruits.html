@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fruits</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Fruits</h1></header>
+<nav>
+<a href="index.html">Accueil</a>
+<a href="fruits.html">Fruits</a>
+<a href="build.html">Build</a>
+</nav>
+<div class="container">
+<input id="search" onkeyup="search()" placeholder="Rechercher...">
+
+<div class="card">
+<h3>Light</h3>
+<p>Dégâts: 80 | Vitesse: 100</p>
+<button onclick="addFav('Light')">Favori</button>
+</div>
+
+<div class="card">
+<h3>Magnétisme (Custom)</h3>
+<p>Dégâts: 90 | Vitesse: 60</p>
+<button onclick="addFav('Magnétisme')">Favori</button>
+</div>
+
+<div class="card">
+<h3>Psychisme (Custom)</h3>
+<p>Dégâts: 70 | Vitesse: 80</p>
+<button onclick="addFav('Psychisme')">Favori</button>
+</div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
